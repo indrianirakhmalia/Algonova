@@ -55,4 +55,5 @@ def test(P1, P2, P3, age):
    else:
        ruff_index = ruffier_index(P1, P2, P3) # calculation
        result = txt_res[ruffier_result(ruff_index, neud_level(age))] # the interpretation and conversion of the numeric preparation level into text data
-       res = txt_index + s
+       res = txt_index + str(ruff_index) + '\n' + txt_workheart + result
+       return res
